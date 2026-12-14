@@ -5,9 +5,10 @@
 </p>
 
 ## 📌 About Me
-- 🎓 B.Tech undergraduate in **Energy Science and Engineering** at **IIT Delhi**
-- 💻 Passionate about full-stack web development, software engineering, and contributing to open-source and student projects
-- 🌱 Exploring cloud/DevOps workflows alongside data and engineering applications
+- 🎓 B.Tech undergraduate in **Energy Engineering** at **IIT Delhi**
+- 💻 Building systems from scratch across **Software Engineering**, **Applied AI/ML**, and **3D Computer Vision**
+- 🛠️ Experienced with **Python, C/C++, Java, PyTorch, OpenCV, Docker, and AWS**, alongside embedded robotics & mechatronics
+- ⚡ Solving algorithmic problems on LeetCode & Codeforces and contributing to research and systems projects
 
 ## 📊 GitHub Stats
 <p align="center">
